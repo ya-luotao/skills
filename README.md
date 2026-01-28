@@ -6,6 +6,7 @@ A collection of Claude Code skills for extending capabilities.
 
 | Skill | Description |
 |-------|-------------|
+| **claude-code-guide** | Comprehensive guide for Claude Code - covers CLI features, hooks, slash commands, MCP servers, settings, IDE integrations, and building custom agents with Claude Agent SDK. |
 | **gemini-api** | Delegate tasks to Google Gemini 3 series models via REST API. Supports text generation, vision/image understanding, image generation (Nano Banana Pro), and image editing. |
 | **openjung-api** | Guide for integrating with the OpenJung (OEJTS) personality test API - a free, open-source alternative to MBTI. Covers fetching questions, calculating results, and retrieving statistics. |
 | **claude-agent-sdk-ruby** | Guide for Ruby developers integrating with Claude Code via the claude-agent-sdk gem. Covers ClaudeAgentSDK.query, Client sessions, message handling, MCP servers, Rails patterns, and troubleshooting. |
@@ -13,6 +14,9 @@ A collection of Claude Code skills for extending capabilities.
 ## Installation
 
 ```bash
+# Install claude-code-guide skill
+npx skills add https://github.com/ya-luotao/skills --skill claude-code-guide
+
 # Install gemini-api skill
 npx skills add https://github.com/ya-luotao/skills --skill gemini-api
 
@@ -27,6 +31,7 @@ npx skills add https://github.com/ya-luotao/skills --skill claude-agent-sdk-ruby
 
 Each skill may have specific requirements:
 
+- **claude-code-guide**: No additional requirements (reference documentation)
 - **gemini-api**: Requires `GEMINI_API_KEY` environment variable
 - **openjung-api**: No API key required (free, open-source API)
 - **claude-agent-sdk-ruby**: Requires Ruby 3.2+, Node.js, and Claude Code CLI
