@@ -25,3 +25,7 @@ Each skill may have specific requirements:
 
 - **gemini-api**: Requires `GEMINI_API_KEY` environment variable
 - **openjung-api**: No API key required (free, open-source API)
+
+## Notes
+
+- **openjung-api**: Mirror of [openmbti/core](https://github.com/openmbti/core)
