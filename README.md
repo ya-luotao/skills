@@ -11,8 +11,7 @@ A collection of Claude Code skills for extending capabilities.
 ## Installation
 
 ```bash
-# Install gemini-api skill
-npx skills add ya-luotao/gemini-api
+npx skills add https://github.com/ya-luotao/skills --skill gemini-api
 ```
 
 ## Requirements
