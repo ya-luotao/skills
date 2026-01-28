@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(chmod:*)",
+      "WebFetch(domain:skills.sh)",
+      "Bash(git push)",
+      "Bash(/Users/luotao/.claude/skills/skill-creator/scripts/init_skill.py:*)",
+      "Bash(/Users/luotao/.claude/skills/skill-creator/scripts/package_skill.py /Users/luotao/space/working/skills/claude-code-hooks)",
+      "Bash(git -C /Users/luotao/space/working/skills log --oneline -10)",
+      "Bash(wc:*)"
+    ]
+  }
+}
