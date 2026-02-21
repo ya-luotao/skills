@@ -12,8 +12,8 @@ Usage:
     python gemini_api.py edit input.jpg "instructions" -o output.png [--model flash|pro-image]
 
 Defaults:
-    - text: gemini-3-pro-preview
-    - vision: gemini-3-pro-preview
+    - text: gemini-3.1-pro-preview
+    - vision: gemini-3.1-pro-preview
     - generate/edit: gemini-3-pro-image-preview (Nano Banana Pro)
 
 Requires GEMINI_API_KEY environment variable.
@@ -32,7 +32,7 @@ from pathlib import Path
 # Model mappings
 TEXT_MODELS = {
     "flash": "gemini-3-flash-preview",
-    "pro": "gemini-3-pro-preview",
+    "pro": "gemini-3.1-pro-preview",
 }
 
 IMAGE_MODELS = {
@@ -222,23 +222,23 @@ def cmd_edit(args):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Gemini 3 series multimodal API client"
+        description="Gemini 3/3.1 series multimodal API client"
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
-    # Text generation (defaults to gemini-3-pro)
+    # Text generation (defaults to gemini-3.1-pro)
     text_parser = subparsers.add_parser("text", help="Text generation")
     text_parser.add_argument("prompt", help="Text prompt")
     text_parser.add_argument("--model", choices=["flash", "pro"], default="pro")
-    text_parser.add_argument("--thinking", choices=["low", "high"], default="high")
+    text_parser.add_argument("--thinking", choices=["low", "medium", "high"], default="high")
     text_parser.set_defaults(func=cmd_text)
 
-    # Vision / image understanding (defaults to gemini-3-pro)
+    # Vision / image understanding (defaults to gemini-3.1-pro)
     vision_parser = subparsers.add_parser("vision", help="Analyze/understand an image")
     vision_parser.add_argument("image", help="Image file path")
     vision_parser.add_argument("prompt", help="Question or instruction about the image")
     vision_parser.add_argument("--model", choices=["flash", "pro"], default="pro")
-    vision_parser.add_argument("--thinking", choices=["low", "high"], default="high")
+    vision_parser.add_argument("--thinking", choices=["low", "medium", "high"], default="high")
     vision_parser.set_defaults(func=cmd_vision)
 
     # Image generation (defaults to Nano Banana Pro)

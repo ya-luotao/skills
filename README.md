@@ -7,7 +7,7 @@ A collection of Claude Code skills for extending capabilities.
 | Skill | Description |
 |-------|-------------|
 | **claude-code-guide** | Comprehensive guide for Claude Code - covers CLI features, hooks, slash commands, MCP servers, settings, IDE integrations, and building custom agents with Claude Agent SDK. |
-| **gemini-api** | Delegate tasks to Google Gemini 3 series models via REST API. Supports text generation, vision/image understanding, image generation (Nano Banana Pro), and image editing. |
+| **gemini-api** | Delegate tasks to Google Gemini 3/3.1 series models via REST API. Supports text generation, vision/image understanding, image generation (Nano Banana Pro), and image editing. Defaults to Gemini 3.1 Pro for text tasks. |
 | **openjung-api** | Guide for integrating with the OpenJung (OEJTS) personality test API - a free, open-source alternative to MBTI. Covers fetching questions, calculating results, and retrieving statistics. |
 | **claude-agent-sdk-ruby** | Guide for Ruby developers integrating with Claude Code via the claude-agent-sdk gem. Covers ClaudeAgentSDK.query, Client sessions, message handling, MCP servers, Rails patterns, and troubleshooting. |
 
